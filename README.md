@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Manoj Yadav B S
 
-<!--
-**manojyadavbs2006-maker/manojyadavbs2006-maker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.E. student in Artificial Intelligence and Machine Learning at AMC Engineering College, Bengaluru.
 
-Here are some ideas to get you started:
+## Skills
+Python, Java, C, C++, SQL, Flask, MongoDB, HTML, CSS, Excel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Artificial Intelligence
+- Machine Learning
+- Web Development
+- Data Analysis
+
+## Featured Project
+Lost and Found Portal - a campus web application built using Python, Flask, and SQLite.
+
+Live Demo: https://nagashreyas021.pythonanywhere.com
+
+## Connect With Me
+LinkedIn: https://www.linkedin.com/in/manoj-yadav-b-s-8b2611336
